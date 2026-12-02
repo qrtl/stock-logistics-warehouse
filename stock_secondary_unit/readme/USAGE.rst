@@ -32,3 +32,10 @@ Updating the on hand quantity in a secondary unit
 #. Fill in the "On Hand Quantity (Secondary Unit)" column for a product having a
    second unit of measure. The "On Hand Quantity" is set accordingly and applied
    right away, as when it is filled in directly.
+
+Serial numbers in a secondary unit
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+When serial numbers are assigned or pasted on a move with a secondary unit,
+the generated lines get the move's secondary unit, and so do lines added by
+hand in the detailed operations.
